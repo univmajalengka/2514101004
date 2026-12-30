@@ -1,0 +1,14 @@
+CREATE TABLE IF NOT EXISTS pemesanan (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    nama_pemesan VARCHAR(100) NOT NULL,
+    nomor_identitas VARCHAR(30) NOT NULL,
+    nomor_hp VARCHAR(20) NOT NULL,
+    waktu_perjalanan INT UNSIGNED NOT NULL,
+    jumlah_peserta INT UNSIGNED NOT NULL,
+    penginapan TINYINT(1) NOT NULL DEFAULT 0,
+    transportasi TINYINT(1) NOT NULL DEFAULT 0,
+    makanan TINYINT(1) NOT NULL DEFAULT 0,
+    harga_paket BIGINT UNSIGNED NOT NULL,
+    jumlah_tagihan BIGINT UNSIGNED NOT NULL,
+    tanggal_pesan TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
